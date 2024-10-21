@@ -1,0 +1,1 @@
+Welcome to the nin0chat documentation!
