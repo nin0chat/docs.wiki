@@ -81,6 +81,20 @@ Sending messages is even more easy. Just send op 0 with in the data object the c
 
 You will get this opcode when connecting. It is simply the latest 100 messages for you to display. The data object contains a `history` array. You can treat its elements as incoming messages, they're the same.
 
+## Member list (opcode 4)
+
+If you receive opcode 4, its data will be structured as:
+```ts
+{
+    users: [
+               { id: string; username: string; }
+    ]
+}
+```
+
+Use this to update the member list. As of now, clicking on a name should copy its user ID.
+         
+
 # Errors
 
 These are handled with opcode -1 and message passed in the data object.
